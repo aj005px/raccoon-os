@@ -25,3 +25,10 @@ This OS follows the standard LFS 12.4 build process, with Xfce4 and supporting l
 - Networking must be configured manually each boot
 - No package manager, packages are built from source manually
 - Compositing is disabled in Xfwm4 due to missing libGL by default
+
+## How to download the OVA
+The image is split into parts due to GitHub's file size limit. Download all parts from the Releases page, then run:
+```
+cat RaccoonOS-v1.ova.part* > RaccoonOS-v1.ova
+```
+Then import RaccoonOS-v1.ova into VirtualBox via File > Import Appliance.
